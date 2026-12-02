@@ -14,10 +14,10 @@ def compute_position_in_frame(p, frame):
     Returns:
         error: p expressed in the new coordinate frame [e_x, e_y]
     """
-    # BEGIN QUESTION 1.2
+    # BEGIN Lab 10, Q2
     "*** REPLACE THIS LINE ***"
     raise NotImplementedError
-    # END QUESTION 1.2
+    # END Lab 10, Q2
 
 
 class BaseController(object):
@@ -76,10 +76,10 @@ class BaseController(object):
         with self.path_condition:
             # Hint: compute all the distances from the current state to the
             # path's waypoints. You may find the `argmin` method useful.
-            # BEGIN QUESTION 1.1
+            # BEGIN Lab 10, Q1
             "*** REPLACE THIS LINE ***"
             raise NotImplementedError
-            # END QUESTION 1.1
+            # END Lab 10, Q1
             return len(path_xytv) - 1
 
     def get_error(self, pose, reference_xytv):

@@ -38,7 +38,7 @@ class PIDController(BaseController):
             control: np.array of velocity and steering angle
                 (velocity should be copied from reference velocity)
         """
-        # BEGIN QUESTION 2.1
+        # BEGIN Lab 11, Q1
         "*** REPLACE THIS LINE ***"
         raise NotImplementedError
-        # END QUESTION 2.1
+        # END Lab 11, Q1
